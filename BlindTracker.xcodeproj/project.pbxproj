@@ -1,0 +1,369 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		841D82E6100B4600AA081556 /* MissionDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9924E37395E9425987045E8A /* MissionDetector.swift */; };
+		213106BC98901F924C8101DA /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD3F4B84CDFB1B10B51D53A9 /* CameraManager.swift */; };
+		2643B7607E34463CC3BA65E0 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2603A6E6FC174E374B9E1B11 /* AudioManager.swift */; };
+		5B0C838F21CFF89C61BCFAF9 /* PlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93D690E66D5604B6F9C73BF5 /* PlayingView.swift */; };
+		631A9091D29786B839CB0854 /* ReadyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F55D5CD2E01DB1DE449DFBCE /* ReadyView.swift */; };
+		6E834754B21CB203275DABD0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CDFF868C9A3B4DF3EE4A058 /* ContentView.swift */; };
+		A7ED73B3F4C4AA000C865B4F /* TitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E613D8BC98726634DC65792F /* TitleView.swift */; };
+		AC6234E4A569A0CA0C550B60 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87D97CA8CFBC07511A65E77D /* ResultView.swift */; };
+		B3078CB925B7540920FAD416 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A74F9E6A4D9BE47E8BCCAE65 /* GameState.swift */; };
+		CBBDA874B5D2BE269ABFF434 /* GeminiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A5D374CBF19D1B28DAD2DD /* GeminiModels.swift */; };
+		DA73065DA194C1919B943DED /* GameManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 247CB51BE94EE3FD3811C034 /* GameManager.swift */; };
+		DD1EE65FF3FD8744EF293ABE /* GeminiLiveClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55395E18A90CA07114D6E4CA /* GeminiLiveClient.swift */; };
+		F3163D07F6A1D2C7E26B9740 /* BlindTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9998343406F4B2B3E29A0FEF /* BlindTrackerApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9924E37395E9425987045E8A /* MissionDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionDetector.swift; sourceTree = "<group>"; };
+		030561C2D49B2665FBA64EC8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		03A5D374CBF19D1B28DAD2DD /* GeminiModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiModels.swift; sourceTree = "<group>"; };
+		1CDFF868C9A3B4DF3EE4A058 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		247CB51BE94EE3FD3811C034 /* GameManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameManager.swift; sourceTree = "<group>"; };
+		2603A6E6FC174E374B9E1B11 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		55395E18A90CA07114D6E4CA /* GeminiLiveClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiLiveClient.swift; sourceTree = "<group>"; };
+		87D97CA8CFBC07511A65E77D /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		93D690E66D5604B6F9C73BF5 /* PlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayingView.swift; sourceTree = "<group>"; };
+		9998343406F4B2B3E29A0FEF /* BlindTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlindTrackerApp.swift; sourceTree = "<group>"; };
+		A74F9E6A4D9BE47E8BCCAE65 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		AAB5182295ABFBC6C5FAC59B /* BlindTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlindTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD3F4B84CDFB1B10B51D53A9 /* CameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		E613D8BC98726634DC65792F /* TitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleView.swift; sourceTree = "<group>"; };
+		F55D5CD2E01DB1DE449DFBCE /* ReadyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadyView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0FC7CBC6D9202C411B454B42 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9998343406F4B2B3E29A0FEF /* BlindTrackerApp.swift */,
+				030561C2D49B2665FBA64EC8 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		112C4B28287E5EFEE851F015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAB5182295ABFBC6C5FAC59B /* BlindTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6C6E6EAD5B933F0118EA1B2E /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				9924E37395E9425987045E8A /* MissionDetector.swift */,
+				2603A6E6FC174E374B9E1B11 /* AudioManager.swift */,
+				CD3F4B84CDFB1B10B51D53A9 /* CameraManager.swift */,
+				247CB51BE94EE3FD3811C034 /* GameManager.swift */,
+				55395E18A90CA07114D6E4CA /* GeminiLiveClient.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		6FD1DA28332934F4A5BDA80F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A74F9E6A4D9BE47E8BCCAE65 /* GameState.swift */,
+				03A5D374CBF19D1B28DAD2DD /* GeminiModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		776AAFFBD1B67619FFE4DA13 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1CDFF868C9A3B4DF3EE4A058 /* ContentView.swift */,
+				93D690E66D5604B6F9C73BF5 /* PlayingView.swift */,
+				F55D5CD2E01DB1DE449DFBCE /* ReadyView.swift */,
+				87D97CA8CFBC07511A65E77D /* ResultView.swift */,
+				E613D8BC98726634DC65792F /* TitleView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B4D4A4D201A9845D47E89CBE = {
+			isa = PBXGroup;
+			children = (
+				EF5561AB0BDA052FE576B4EB /* BlindTracker */,
+				112C4B28287E5EFEE851F015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EF5561AB0BDA052FE576B4EB /* BlindTracker */ = {
+			isa = PBXGroup;
+			children = (
+				0FC7CBC6D9202C411B454B42 /* App */,
+				6C6E6EAD5B933F0118EA1B2E /* Managers */,
+				6FD1DA28332934F4A5BDA80F /* Models */,
+				776AAFFBD1B67619FFE4DA13 /* Views */,
+			);
+			path = BlindTracker;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2659DBCD2D4554B3A5EB3300 /* BlindTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4567B0D01BAF71DBD4DF40B3 /* Build configuration list for PBXNativeTarget "BlindTracker" */;
+			buildPhases = (
+				5CD2E382A96AB0EF43FA1F5D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlindTracker;
+			packageProductDependencies = (
+			);
+			productName = BlindTracker;
+			productReference = AAB5182295ABFBC6C5FAC59B /* BlindTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4106F7A0CA6ABBA68A663ED0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 19D8E99977056D0539E15A5B /* Build configuration list for PBXProject "BlindTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B4D4A4D201A9845D47E89CBE;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2659DBCD2D4554B3A5EB3300 /* BlindTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5CD2E382A96AB0EF43FA1F5D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				841D82E6100B4600AA081556 /* MissionDetector.swift in Sources */,
+				2643B7607E34463CC3BA65E0 /* AudioManager.swift in Sources */,
+				F3163D07F6A1D2C7E26B9740 /* BlindTrackerApp.swift in Sources */,
+				213106BC98901F924C8101DA /* CameraManager.swift in Sources */,
+				6E834754B21CB203275DABD0 /* ContentView.swift in Sources */,
+				DA73065DA194C1919B943DED /* GameManager.swift in Sources */,
+				B3078CB925B7540920FAD416 /* GameState.swift in Sources */,
+				DD1EE65FF3FD8744EF293ABE /* GeminiLiveClient.swift in Sources */,
+				CBBDA874B5D2BE269ABFF434 /* GeminiModels.swift in Sources */,
+				5B0C838F21CFF89C61BCFAF9 /* PlayingView.swift in Sources */,
+				631A9091D29786B839CB0854 /* ReadyView.swift in Sources */,
+				AC6234E4A569A0CA0C550B60 /* ResultView.swift in Sources */,
+				A7ED73B3F4C4AA000C865B4F /* TitleView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AE732EDCFC42EAA698CDA7AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B814DEEC99789122C2C389FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FSMJ3UV339;
+				INFOPLIST_FILE = BlindTracker/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blindtracker.app;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C24EBD3CE689417E071BFEC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FF2FCB7CB208EAD07A944059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FSMJ3UV339;
+				INFOPLIST_FILE = BlindTracker/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blindtracker.app;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19D8E99977056D0539E15A5B /* Build configuration list for PBXProject "BlindTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE732EDCFC42EAA698CDA7AE /* Debug */,
+				C24EBD3CE689417E071BFEC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4567B0D01BAF71DBD4DF40B3 /* Build configuration list for PBXNativeTarget "BlindTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF2FCB7CB208EAD07A944059 /* Debug */,
+				B814DEEC99789122C2C389FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4106F7A0CA6ABBA68A663ED0 /* Project object */;
+}
